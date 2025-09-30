@@ -1,0 +1,129 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  
+}
+.site-header {
+  /* Thêm bóng đổ nhẹ để header nổi bật trên nền trang */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08); 
+  background-color: white; /* Đảm bảo header luôn có nền trắng */
+  
+}
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+}
+
+/* Top Bar */
+.top-bar {
+  background-color: #0072bc;
+  padding: 8px 0;
+}
+
+.top-bar .content-wrapper {
+  justify-content: flex-end;
+}
+
+.top-bar a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  margin-left: 20px;
+}
+
+.top-bar a:hover {
+  text-decoration: underline;
+}
+
+/* Main Header */
+.main-header {
+  background-color: white;
+  padding: 15px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.main-header .content-wrapper {
+  justify-content: space-between;
+}
+
+.logo {
+  height: 45px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 450px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 12px 20px 12px 40px; /* Thêm padding bên trái cho icon */
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  font-size: 16px;
+  margin-right: auto
+}
+
+.search-container .search-icon {
+  position: absolute;
+  left: 15px;
+  color: #888;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.action-icon {
+  font-size: 24px;
+  color: #0072bc;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.language-selector {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.language-selector img {
+  width: 28px;
+  margin-right: 8px;
+}
+
+.language-selector svg {
+  color: #555;
+}
+
+
+/* Navigation Bar */
+.navigation-bar {
+  background-color: white;
+  padding: 15px 0;
+}
+
+.navigation-bar .content-wrapper {
+  justify-content: center;
+}
+
+.navigation-bar a {
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 20px;
+  padding-bottom: 5px;
+}
+
+.navigation-bar a:hover {
+  color: #0072bc;
+  border-bottom: 2px solid #0072bc;
+}
